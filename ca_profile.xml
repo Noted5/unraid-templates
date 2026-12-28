@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Hi, I'm Noted5. I make Bulkferry, a small open source app for sending files, and I run its server on my own Unraid.</Profile>
+  <Icon>https://raw.githubusercontent.com/Noted5/unraid-templates/main/icon.png</Icon>
+  <WebPage>https://github.com/Noted5</WebPage>
+</CommunityApplications>
